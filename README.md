@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi 👋 I'm Lata Suryawanshi
 
-<!--
-**Suryavanshilata/Suryavanshilata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 M.Sc. Computer Science Graduate  
+💻 Python Developer | Data Science Enthusiast | Open to Work  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+I am a passionate Python developer and data science enthusiast with hands-on experience in data analysis, machine learning, and web development. I enjoy building real-world projects using Python, APIs, and modern web technologies.
+
+---
+
+## 🛠️ Skills
+- Python  
+- SQL  
+- Machine Learning  
+- Data Analysis  
+- Pandas  
+- Scikit-learn  
+- Microsoft Excel  
+- Power BI  
+- Tableau  
+- Data Visualization  
+- Git & GitHub  
+- REST APIs  
+- HTML, CSS, JavaScript  
+- MongoDB  
+
+---
+
+## 🚀 Projects
+
+### 🤖 AI Chatbot
+Developed an AI chatbot using Python and NLP techniques to simulate human conversation.
+
+### 🌍 Earthquake Data Visualizer
+Built an interactive earthquake visualization project using API data and JavaScript.
+
+### 📊 Data Analysis Project
+Performed data analysis using Python, Pandas, and Excel to extract meaningful insights from datasets.
+
+### 🌐 MERN Stack Applications
+Developed full-stack web applications using MongoDB, Express.js, React.js, and Node.js.
+
+---
+
+## 🌱 Currently Learning
+- Advanced Python  
+- Machine Learning  
+- Data Analytics  
+
+---
+
+## 📫 Connect With Me
+🔗 LinkedIn:  
+https://www.linkedin.com/in/lata-suryawanshi
+
+💻 GitHub:  
+https://github.com/Suryavanshilata
