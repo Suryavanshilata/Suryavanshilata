@@ -57,3 +57,8 @@ https://www.linkedin.com/in/lata-suryawanshi
 
 💻 GitHub:  
 https://github.com/Suryavanshilata
+
+🌐 Portfolio
+https://latasuryavanshi.github.io
+
+Personal developer portfolio showcasing my Python, Data Analysis, AI, and Full-Stack projects.
