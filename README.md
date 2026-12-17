@@ -53,7 +53,7 @@ Developed full-stack web applications using MongoDB, Express.js, React.js, and N
 
 ## 📫 Connect With Me
 🔗 LinkedIn:  
-https://www.linkedin.com/in/lata-suryawanshi
+[https://www.linkedin.com/in/lata-suryawanshi](https://www.linkedin.com/in/lata-suryawanshi-b10573252/)
 
 💻 GitHub:  
 https://github.com/Suryavanshilata
